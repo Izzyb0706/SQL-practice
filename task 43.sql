@@ -99,7 +99,7 @@ insert into campers values(101, 'Alex', 'Rivera', 89.50, '2025-06-09') on duplic
 /* 13) Insert multiple rows.
    - Insert four more rows with DIFFERENT data than any samples shown earlier in class.
      Example values (you may adjust dates/rates):
-       (102, 'Priya',  'Shah',    95.00, '2025-06-10')
+       (102, 'freya',  'blue',    95.00, '2025-06-10')
        (103, 'Jordan', 'Lee',     72.25, '2025-06-11')
        (104, 'Mateo',  'Garcia',  80.00, '2025-06-11')
        (105, 'Sakura', 'Tanaka',  99.99, '2025-06-12')
@@ -113,7 +113,7 @@ insert into campers values(102, 'Priya',  'Shah',    95.00, '2025-06-10'),
 /* 14) Insert with specific columns only.
    - Insert a row with ONLY camper_id, first_name, last_name (leave others NULL):
 */
-insert into campers (camper_id,first_name, last_name) values (500,"jordan","klemm")on duplicate key update camper_id = camper_id;
+insert into campers (camper_id,first_name, last_name) values (500,"Keanu","Crocker")on duplicate key update camper_id = camper_id;
  
 /* 15) Verify.
    - Show all rows currently in the campers table.
@@ -126,9 +126,9 @@ select * from campers;
 */
 -- Answer
 -- Bad Attempt:
-insert into campers values ("dakota",0.67,"kuhn", 160, "2025-10-19");
+insert into campers values ("Izzy",0.67,"Brown", 160, "2025-10-19");
 -- Good Attempt:
-insert into campers (first_name,daily_rate, last_name,camper_id,start_date ) values ("dakota",0.67,"kuhn", 160,"2025-10-19");
+insert into campers (first_name,daily_rate, last_name,camper_id,start_date ) values ("Izzy",0.67,"Brown", 160,"2025-10-19");
 select * from campers;
 /* 17) Drop a table.
    - Delete the campers table entirely.
